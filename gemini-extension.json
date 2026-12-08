@@ -1,0 +1,11 @@
+{
+  "name": "oglabs",
+  "version": "1.0.0",
+  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "mcpServers": {
+    "oglabs": {
+      "httpUrl": "https://oglabs.io/api/mcp"
+    }
+  },
+  "contextFileName": "skills/oglabs/SKILL.md"
+}

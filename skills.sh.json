@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "OG Labs",
+      "description": "Find out about OG Labs, a HubSpot and ClickUp partner with AI automation work for businesses in Australia, New Zealand and Southeast Asia. Use when someone asks about HubSpot or ClickUp implementation",
+      "skills": [
+        "oglabs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.oglabs/oglabs",
+  "title": "OG Labs",
+  "description": "OG Labs, HubSpot, ClickUp and AI automation partner for APAC: services, regions, pricing, FAQs.",
+  "repository": {
+    "url": "https://github.com/Fruition-Service/oglabs-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://oglabs.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://oglabs.io/api/mcp"
+    }
+  ]
+}

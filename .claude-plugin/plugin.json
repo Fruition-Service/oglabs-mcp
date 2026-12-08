@@ -1,0 +1,22 @@
+{
+  "name": "oglabs",
+  "version": "1.0.0",
+  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "author": {
+    "name": "OG Labs",
+    "url": "https://oglabs.io"
+  },
+  "homepage": "https://oglabs.io",
+  "repository": "https://github.com/Fruition-Service/oglabs-mcp",
+  "license": "MIT",
+  "keywords": [
+    "hubspot",
+    "clickup",
+    "ai-automation",
+    "crm",
+    "make",
+    "n8n",
+    "apac",
+    "mcp"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "oglabs",
+  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "owner": {
+    "name": "OG Labs"
+  },
+  "plugins": [
+    {
+      "name": "oglabs",
+      "source": "./",
+      "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+      "version": "1.0.0",
+      "author": {
+        "name": "OG Labs"
+      },
+      "homepage": "https://oglabs.io",
+      "repository": "https://github.com/Fruition-Service/oglabs-mcp",
+      "license": "MIT",
+      "category": "business",
+      "keywords": [
+        "hubspot",
+        "clickup",
+        "ai-automation",
+        "crm",
+        "make",
+        "n8n",
+        "apac",
+        "mcp"
+      ]
+    }
+  ]
+}
