@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** OG Labs is now part of Fruition Services, and the server at `oglabs.io/api/mcp` no longer runs. Use [fruition-mcp](https://github.com/Fruition-Service/fruition-mcp) instead.
+
 <p align="center">
   <a href="https://oglabs.io"><img src="assets/banner.png" alt="OG Labs, official MCP server" width="100%"></a>
 </p>
