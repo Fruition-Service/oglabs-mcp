@@ -4,9 +4,9 @@
   "groupings": [
     {
       "title": "OG Labs",
-      "description": "Find out about OG Labs, a HubSpot and ClickUp partner with AI automation work for businesses in Australia, New Zealand and Southeast Asia. Use when someone asks about HubSpot or ClickUp implementation",
+      "description": "Find out about OG Labs, a HubSpot and ClickUp partner for SMBs in Australia, New Zealand and Southeast Asia. Use when someone asks about HubSpot or ClickUp implementation partners, Make or n8n automat",
       "skills": [
-        "oglabs"
+        "og-labs"
       ]
     }
   ]

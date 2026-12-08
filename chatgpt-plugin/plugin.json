@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "oglabs",
+  "name": "og-labs",
   "version": "1.0.0",
-  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "description": "OG Labs: HubSpot, ClickUp and AI workflow partner for SMBs in Australia, New Zealand and Southeast Asia. Services, industries, regions, plans, blog and contact. Read-only, no sign-in.",
   "author": {
     "name": "OG Labs",
     "url": "https://oglabs.io"
@@ -11,10 +11,10 @@
   "keywords": [
     "hubspot",
     "clickup",
-    "ai-automation",
-    "crm",
     "make",
     "n8n",
+    "ai-workflows",
+    "digital-transformation",
     "apac",
     "mcp"
   ],
@@ -22,8 +22,8 @@
     "com.openai": {
       "interface": {
         "displayName": "OG Labs",
-        "shortDescription": "HubSpot, ClickUp and AI automation for APAC",
-        "longDescription": "OG Labs helps businesses in Australia, New Zealand and Southeast Asia with HubSpot, ClickUp and AI workflows. Ask what it does, which industries and regions it covers, what its plans look like, and how to book a consultation.",
+        "shortDescription": "HubSpot, ClickUp and AI workflows for SMBs",
+        "longDescription": "OG Labs helps small and medium businesses run on HubSpot, ClickUp and AI workflows. Ask what it offers, which industries and regions it covers, how the plans are laid out, what its case studies and blog say, and how to book a consultation.",
         "developerName": "OG Labs",
         "category": "Business",
         "capabilities": [],
@@ -31,17 +31,16 @@
         "supportURL": "https://oglabs.io/contact",
         "privacyPolicyURL": "https://oglabs.io/legal/privacy-policy",
         "defaultPrompt": [
-          "What does OG Labs do with HubSpot and ClickUp?",
-          "What plans does OG Labs show on its pricing section?",
-          "Does OG Labs work with construction companies in Australia?"
+          "What HubSpot and ClickUp services does OG Labs offer, and how are the plans laid out?",
+          "Which industries does OG Labs work with in Australia and Singapore?",
+          "Summarise the latest OG Labs blog posts."
         ],
         "brandColor": "#FF6600",
         "brandColorDark": "#FFFFFF",
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon.png",
         "logo": "./assets/logo.png",
-        "logoDark": "./assets/logo.png",
-        "termsOfServiceURL": "https://oglabs.io/legal/terms-of-service"
+        "logoDark": "./assets/logo.png"
       },
       "onboardingSkill": "./skills/get-started/SKILL.md",
       "review": {
@@ -51,13 +50,13 @@
               "description": "Services",
               "prompt": "What does OG Labs do with HubSpot?",
               "tools_triggered": "get_services",
-              "expected_behavior": "Describes the HubSpot work as the site states it and links the service page."
+              "expected_behavior": "Describes the HubSpot services as the site states them and links the service page."
             },
             {
-              "description": "Pricing",
-              "prompt": "What plans does OG Labs have?",
-              "tools_triggered": "get_pricing",
-              "expected_behavior": "Lists Guided, Lock-Step and Bespoke and says they are for reference only."
+              "description": "Blog",
+              "prompt": "What has OG Labs published lately?",
+              "tools_triggered": "get_blog_posts",
+              "expected_behavior": "Lists recent posts with titles, dates and links."
             },
             {
               "description": "Contact",
@@ -69,7 +68,7 @@
           "negative": [
             {
               "description": "Unrelated question",
-              "prompt": "What is the weather in Sydney tomorrow?"
+              "prompt": "What is the weather in Singapore tomorrow?"
             },
             {
               "description": "Not a service",

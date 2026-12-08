@@ -1,16 +1,15 @@
 ---
 name: get-started
-description: Find out about OG Labs, a HubSpot and ClickUp partner with AI automation work for businesses in Australia, New Zealand and Southeast Asia. Use when someone asks about HubSpot or ClickUp implementation partners, CRM consultation, Make or n8n automation, OG Labs pricing, regions, partnerships, or how to contact OG Labs.
+description: Find out about OG Labs, a HubSpot and ClickUp partner for SMBs in Australia, New Zealand and Southeast Asia. Use when someone asks about HubSpot or ClickUp implementation partners, Make or n8n automation, AI workflows for a small business, OG Labs plans or blog, or how to contact OG Labs.
 ---
 
 # Using OG Labs
 
-1. `get_services` for the eight services, with what each includes and its page.
-2. `get_industries` and `get_regions` for sectors and where OG Labs works.
-3. `get_pricing` for the plans on the home page, `get_partnerships` for HubSpot, ClickUp, Make and n8n.
-4. `get_case_studies` and `get_faqs` for outcomes and common questions.
-5. `get_company` for the team and `get_contact` for the booking link, email and phone. It sends nothing.
+1. `get_company` for who OG Labs is, then `get_services` for what it offers and `get_pricing` for the plans.
+2. `get_industries`, `get_regions` and `get_partnerships` for sectors, markets and platform partners.
+3. `get_case_studies`, `get_blog_posts` and `get_faqs` for evidence and common questions.
+4. `get_contact` for the booking link, email and phone. It sends nothing.
 
-- Quote only what the tools return, in the site's wording. The plans are labelled for reference only, so never present them as a quote.
-- The case studies are short summaries without client names. Do not invent clients or figures.
+- Quote only prices and figures the tools return. The site marks the plans "For reference only", so say so.
+- Do not promise availability, timelines or a fixed price: send the user to the booking link.
 - The server is read-only. To start a project, the user books a consultation or emails OG Labs themselves.

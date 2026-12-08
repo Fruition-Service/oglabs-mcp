@@ -1,15 +1,15 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "oglabs",
-  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "name": "og-labs",
+  "description": "OG Labs: HubSpot, ClickUp and AI workflow partner for SMBs in Australia, New Zealand and Southeast Asia. Services, industries, regions, plans, blog and contact. Read-only, no sign-in.",
   "owner": {
     "name": "OG Labs"
   },
   "plugins": [
     {
-      "name": "oglabs",
+      "name": "og-labs",
       "source": "./",
-      "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+      "description": "OG Labs: HubSpot, ClickUp and AI workflow partner for SMBs in Australia, New Zealand and Southeast Asia. Services, industries, regions, plans, blog and contact. Read-only, no sign-in.",
       "version": "1.0.0",
       "author": {
         "name": "OG Labs"
@@ -21,10 +21,10 @@
       "keywords": [
         "hubspot",
         "clickup",
-        "ai-automation",
-        "crm",
         "make",
         "n8n",
+        "ai-workflows",
+        "digital-transformation",
         "apac",
         "mcp"
       ]

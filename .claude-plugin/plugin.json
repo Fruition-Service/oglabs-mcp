@@ -1,7 +1,7 @@
 {
-  "name": "oglabs",
+  "name": "og-labs",
   "version": "1.0.0",
-  "description": "OG Labs: HubSpot, ClickUp and AI automation for businesses in Australia, New Zealand and Southeast Asia. Services, industries, regions, pricing, partnerships, FAQs and contact. Read-only, no sign-in.",
+  "description": "OG Labs: HubSpot, ClickUp and AI workflow partner for SMBs in Australia, New Zealand and Southeast Asia. Services, industries, regions, plans, blog and contact. Read-only, no sign-in.",
   "author": {
     "name": "OG Labs",
     "url": "https://oglabs.io"
@@ -12,10 +12,10 @@
   "keywords": [
     "hubspot",
     "clickup",
-    "ai-automation",
-    "crm",
     "make",
     "n8n",
+    "ai-workflows",
+    "digital-transformation",
     "apac",
     "mcp"
   ]

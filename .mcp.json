@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "oglabs": {
+    "og-labs": {
       "type": "http",
       "url": "https://oglabs.io/api/mcp"
     }
